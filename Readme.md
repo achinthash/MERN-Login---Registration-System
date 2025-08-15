@@ -29,21 +29,22 @@ npm install
 ```bash 
 cd frontend
 npm install
-``` 
-### 4. Create .env file for backend
+```
+### 4. Create `uploads` file inside `backend` folder
+### 5. Create .env file for backend
 ``` bash 
 PORT=8080
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-### 5. Run the backend server
+### 6. Run the backend server
 ```bash
 cd backend
 npm start
 ```
 
-### 6. Run the frontend React app
+### 7. Run the frontend React app
 ```bash
 cd frontend
 npm start
